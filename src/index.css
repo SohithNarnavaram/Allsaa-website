@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600;700&family=League+Spartan:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Allsaa Jewelry - Luxury Design System
+All colors MUST be HSL for consistency.
+*/
+
+@layer base {
+  :root {
+    /* Lime & Pink Modern Palette - #c2dc80 (lime) & #ea9caf (rose pink) */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
+
+    /* Rose Pink Primary - #ea9caf */
+    --primary: 348 68% 76%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 348 68% 85%;
+    --primary-dark: 348 58% 66%;
+    
+    /* Lime Green Secondary - #c2dc80 */
+    --secondary: 76 49% 68%;
+    --secondary-foreground: 0 0% 15%;
+    --secondary-light: 76 55% 78%;
+    --secondary-dark: 76 45% 58%;
+
+    /* Muted Tones */
+    --muted: 76 30% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    /* Accent - Darker Pink */
+    --accent: 348 65% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 76 25% 90%;
+    --input: 76 25% 90%;
+    --ring: 348 68% 76%;
+
+    --radius: 1rem;
+    
+    /* Custom Modern Gradients */
+    --gradient-lime-pink: linear-gradient(135deg, #c2dc80, #ea9caf);
+    --gradient-pink-lime: linear-gradient(135deg, #ea9caf, #c2dc80);
+    --gradient-hero: linear-gradient(135deg, rgba(234, 156, 175, 0.15), rgba(194, 220, 128, 0.15));
+    --gradient-lime: linear-gradient(135deg, #c2dc80, #d4e69a);
+    --gradient-pink: linear-gradient(135deg, #ea9caf, #f0b5c3);
+    
+    /* Modern Shadows */
+    --shadow-lime: 0 10px 40px -10px rgba(194, 220, 128, 0.4);
+    --shadow-pink: 0 10px 40px -10px rgba(234, 156, 175, 0.4);
+    --shadow-soft: 0 4px 20px -4px rgba(0, 0, 0, 0.1);
+    
+    /* Smooth Transitions */
+    --transition-luxury: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-quick: all 0.2s ease-out;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 348 68% 76%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 76 49% 95%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 76 20% 91%;
+    --sidebar-ring: 348 68% 76%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground font-sans antialiased;
+    font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, rgba(234, 156, 175, 0.08), rgba(194, 220, 128, 0.08));
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+  }
+
+  .league-spartan {
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+  }
+}
+
+@layer components {
+  /* Modern Button Variants */
+  .btn-luxury {
+    background: linear-gradient(135deg, #ea9caf, #f0b5c3);
+    @apply text-white font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105;
+  }
+  
+  .btn-lime {
+    background: linear-gradient(135deg, #c2dc80, #d4e69a);
+    @apply text-gray-800 font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105;
+  }
+  
+  .btn-gradient {
+    background: linear-gradient(135deg, #ea9caf, #c2dc80);
+    @apply text-white font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105;
+  }
+  
+  .btn-ghost-luxury {
+    @apply border-2 border-primary text-primary bg-transparent hover:bg-primary hover:text-white transition-all duration-300;
+  }
+
+  .btn-ghost-lime {
+    @apply border-2 bg-transparent hover:bg-[#c2dc80] hover:text-gray-800 transition-all duration-300;
+    border-color: #c2dc80;
+    color: #c2dc80;
+  }
+
+  /* Card Hover Effects */
+  .card-luxury {
+    @apply bg-white border-2 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2;
+    border-color: rgba(194, 220, 128, 0.3);
+  }
+  
+  /* Gradient Backgrounds */
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-lime-pink {
+    background: var(--gradient-lime-pink);
+  }
+  
+  .gradient-pink-lime {
+    background: var(--gradient-pink-lime);
+  }
+
+  .gradient-lime {
+    background: var(--gradient-lime);
+  }
+
+  .gradient-pink {
+    background: var(--gradient-pink);
+  }
+  
+  /* Shimmer Animation */
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .shimmer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease-in-out;
+  }
+  
+  .shimmer:hover::before {
+    left: 100%;
+  }
+
+  /* Glow Effects */
+  .glow-pink {
+    box-shadow: 0 0 20px rgba(234, 156, 175, 0.5);
+  }
+
+  .glow-lime {
+    box-shadow: 0 0 20px rgba(194, 220, 128, 0.5);
+  }
+}
