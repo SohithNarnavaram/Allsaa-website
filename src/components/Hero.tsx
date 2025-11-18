@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Sparkles, Star, TrendingUp, Award } from 'lucide-react';
-import heroImage from '@/assets/hero-jewelry.jpg';
+import heroImage from '@/assets/drop earrings.jpg';
 
 const Hero = () => {
   return (
@@ -25,13 +25,14 @@ const Hero = () => {
 
             <div className="space-y-6">
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-serif font-bold leading-tight">
-                <span className="block text-gray-900">Discover Your</span>
+                <span className="block text-gray-900">Wear the layers
+                </span>
                 <span className="block text-6xl sm:text-7xl lg:text-8xl bg-gradient-to-r from-pink via-pink-light to-lime bg-clip-text text-transparent">
-                  Perfect Jewelry
+                  Bring the colour
                 </span>
               </h1>
               <p className="text-xl text-gray-700 max-w-lg leading-relaxed font-medium">
-                Elegant costume and fashion jewelry crafted with precision and designed to make every moment special.
+                Allsaa is made to layer, stack, and serve, from 9 AM meetings to afterparty moments. Anti-tarnish. Anti-boring. Always extra. Always main character energy.
               </p>
             </div>
             
