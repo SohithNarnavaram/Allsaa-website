@@ -1,8 +1,8 @@
-# LoyeGold - E-commerce Jewelry Site
+# Allsaa - Premium Costume & Fashion Jewelry
 
 ## Project Info
 
-LoyeGold is a modern e-commerce jewelry website with a clean, minimalistic design and advanced UI.  
+Allsaa is a modern e-commerce jewelry website with a clean, minimalistic design and advanced UI.  
 It is built with the following technologies:
 
 - **Vite** – fast development build tool
